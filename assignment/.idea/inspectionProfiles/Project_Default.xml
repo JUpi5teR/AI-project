@@ -1,0 +1,31 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="accelerate" />
+          <option value="diffusers" />
+          <option value="gradio" />
+          <option value="lpips" />
+          <option value="open_clip_torch" />
+          <option value="openai" />
+          <option value="polars" />
+          <option value="tenacity" />
+          <option value="tensorboard" />
+          <option value="torch" />
+          <option value="torchvision" />
+          <option value="vision-aided-loss" />
+          <option value="omegaconf" />
+          <option value="python-dotenv" />
+          <option value="transformers" />
+          <option value="peft" />
+          <option value="einops" />
+          <option value="pydantic" />
+          <option value="opencv-python-headless" />
+          <option value="timm" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
